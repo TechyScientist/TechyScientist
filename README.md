@@ -5,9 +5,9 @@
 ### About Me
 📍 Sault Ste. Marie, ON
 
-💼 Sessional Instructor, Faculty of Computer Science & Technology, Algoma University
+💼 Part Time Faculty, Faculty of Computer Science & Technology, Algoma University
 
-🎓 Honours BSc Computer Science (Algoma University)
+🎓 BSc Computer Science (Algoma University)
 
 🎓 MCS (Wilfrid Laurier University)
 
